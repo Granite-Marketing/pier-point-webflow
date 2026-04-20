@@ -1033,7 +1033,8 @@
       sections.forEach((section) => {
         const mm = gsap.matchMedia();
         mm.add("(min-width: 768px)", () => {
-          const duration = 1;
+          const duration = 0.5;
+          const figureDuration = 1;
           const ease = "power2.inOut";
           const figures = section.querySelectorAll("figure");
           const headerTitles = section.querySelectorAll("header > *:first-child");
@@ -1055,7 +1056,7 @@
           };
           figures.forEach((figure) => {
             const tl = gsap.timeline({
-              defaults: { duration, ease },
+              defaults: { duration: figureDuration, ease },
               onComplete: maybeAddCompleteClass
             });
             gsap.set(figure, {
@@ -1079,7 +1080,7 @@
             titleAnimation(headerTitle, tl);
             ScrollTrigger.create({
               trigger: headerTitle,
-              start: "top 80%",
+              start: "top 90%",
               markers: false,
               animation: tl
             });
@@ -1105,7 +1106,7 @@
             });
             ScrollTrigger.create({
               trigger: paragraph,
-              start: "top 80%",
+              start: "top 90%",
               markers: false,
               animation: tl
             });
@@ -1130,7 +1131,7 @@
             );
             ScrollTrigger.create({
               trigger: link,
-              start: "top 80%",
+              start: "top 90%",
               markers: false,
               animation: tl
             });
@@ -1147,7 +1148,7 @@
             });
             ScrollTrigger.create({
               trigger: liItems[0].parentElement || liItems[0],
-              start: "top 80%",
+              start: "top 90%",
               markers: false,
               animation: tl
             });
@@ -1171,7 +1172,7 @@
             );
             ScrollTrigger.create({
               trigger: otherLink,
-              start: "top 80%",
+              start: "top 90%",
               markers: false,
               animation: tl
             });
@@ -1211,7 +1212,7 @@
               });
               ScrollTrigger.create({
                 trigger: figure,
-                start: "top 80%",
+                start: "top 90%",
                 markers: false,
                 animation: tl
               });
@@ -1259,7 +1260,7 @@
             }
             ScrollTrigger.create({
               trigger: headerTitle,
-              start: "top 80%",
+              start: "top 90%",
               markers: false,
               animation: tl
             });
@@ -1289,7 +1290,7 @@
               });
               ScrollTrigger.create({
                 trigger: paragraph,
-                start: "top 80%",
+                start: "top 90%",
                 markers: false,
                 animation: tl
               });
@@ -1337,7 +1338,7 @@
               );
               ScrollTrigger.create({
                 trigger: link,
-                start: "top 80%",
+                start: "top 90%",
                 markers: false,
                 animation: tl
               });
@@ -1371,7 +1372,7 @@
               );
               ScrollTrigger.create({
                 trigger: li.parentElement,
-                start: "top 80%",
+                start: "top 90%",
                 markers: false,
                 animation: tl
               });
@@ -1416,7 +1417,7 @@
               );
               ScrollTrigger.create({
                 trigger: otherLink,
-                start: "top 80%",
+                start: "top 90%",
                 markers: false,
                 animation: tl
               });
